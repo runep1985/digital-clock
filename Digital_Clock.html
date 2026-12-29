@@ -1,0 +1,57 @@
+<!--
+ Digital Clock .html code
+
+ Linked CSS file: ./style.css in the same directory.
+ Created the digital_clock.ini file for Rainmeter.
+-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div id="credit">Created by Rune Pedersen</div>
+
+    <div id="clock-container">
+      <div id="date">Loading date...</div>
+      <div id="clock">--:--:--</div>
+    </div>
+
+    <script>
+      console.log("Digital Clock Loaded");
+      console.log(
+        "Date format: en-NO (Norwegian) with weekday, day, month, year",
+      );
+      console.log("Time format: 24-hour format with seconds");
+      console.log("Date and time will update every second. ");
+
+      const clock = document.getElementById("clock");
+      const date = document.getElementById("date");
+
+      function updateClock() {
+        clock.textContent = new Date().toLocaleTimeString();
+      }
+
+      function updateDate() {
+        date.textContent = new Date().toLocaleDateString("en-NO", {
+          weekday: "long",
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+        });
+      }
+
+      updateClock();
+      updateDate();
+
+      setInterval(updateClock, 1000);
+    </script>
+  </body>
+</html>
+
+<!-- Save the file as a .html file, and type only ! to get the HTML template. -->
