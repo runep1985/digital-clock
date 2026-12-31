@@ -6,6 +6,7 @@
  Updated folder stucture to include assets folder for CSS and favicon.
  Created favicon for the digital clock.
  Changed formatting of the date and time to Norwegian format.
+ Changed updateclock to update constantly, raighter than only updating when the page is refreshed.
 
 URL: https://time.rpcloud.no
 -->
@@ -58,10 +59,13 @@ URL: https://time.rpcloud.no
         });
       }
 
-      updateClock();
-      updateDate();
+      function updateDisplay() {
+        updateClock();
+        updateDate();
+      }
 
-      setInterval(updateClock, 1000);
+      updateDisplay();
+      setInterval(updateDisplay, 1000);
     </script>
     <footer>
       <div class="credit" id="credit">
