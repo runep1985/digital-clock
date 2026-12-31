@@ -11,15 +11,6 @@ body {
     margin: 0;
 }
 
-#credit {
-    font-family: Arial, sans-serif;
-    font-size: 14px;
-    color: #888888;
-    text-align: center;
-    margin-bottom: 15px;
-    letter-spacing: 2px;
-}
-
 #clock-container {
     background-color: #292929;
     padding: 30px 50px;
