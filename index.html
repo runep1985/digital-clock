@@ -33,7 +33,7 @@ URL: https://time.rpcloud.no
     <script>
       console.log("Digital Clock Loaded");
       console.log(
-        "Date format: en-NO (Norwegian) with weekday, day, month, year",
+        "Date format: nb-NO (Norwegian) with weekday, day, month, year",
       );
       console.log("Time format: 24-hour format with seconds");
 
@@ -42,15 +42,15 @@ URL: https://time.rpcloud.no
 
       function updateClock() {
         clock.textContent = new Date().toLocaleTimeString("nb-NO", {
-	hour: "2-digit",
-	minute: "2-digit",
-	second: "2-digit",
-	hour12: false
-});
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false,
+        });
       }
 
       function updateDate() {
-        date.textContent = new Date().toLocaleDateString("en-NO", {
+        date.textContent = new Date().toLocaleDateString("nb-NO", {
           weekday: "long",
           day: "numeric",
           month: "long",
